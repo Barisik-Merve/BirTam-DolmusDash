@@ -91,6 +91,8 @@ git clone https://github.com/Barisik-Merve/BirTam-DolmusDash.git
 2. `Assets/DolmusDash/Scenes/DolmusDash.unity` sahnesini aç.
 3. Game görünümünü **1080×1920 (dikey)** yap ve **Play**'e bas.
 
+**Windows derlemesi:** Unity menüsünden `Dolmuş Dash → Teslim İçin Windows Derlemesi Al (.exe)` → `Build/Windows/BirTam.exe` (450×800 dikey pencere). Proje ayarları derlemeden sonra eski hâline döner.
+
 Sahne tamamen koddan kurulur (`DolmusDashBootstrap`); hiçbir prefab ya da sürükle-bırak bağlantısı gerekmez. Ayrıntılı kurulum notları: [`Assets/DolmusDash/KURULUM.md`](Assets/DolmusDash/KURULUM.md).
 
 ### Editör menüsü: `Dolmuş Dash`
@@ -112,6 +114,7 @@ Assets/DolmusDash/
 ├── DolmusDashConfig.asset      # Tüm denge değerleri (GameConfig ScriptableObject)
 ├── KURULUM.md
 ├── Editor/DolmusDashSetup.cs   # Editör menüsü: test kaydı, yedek, senaryo, ekran görüntüsü
+├── Editor/DolmusDashBuild.cs   # Teslim için Windows derlemesi ve çalıştırma kontrolü
 ├── Scenes/DolmusDash.unity     # Tek sahne (derleme listesindeki tek sahne)
 └── Scripts/
     ├── DolmusDashBootstrap.cs  # Sahneyi koddan kurar
@@ -132,7 +135,8 @@ Assets/DolmusDash/
     └── RoadScroller.cs · WorldLayout.cs · UIFactory.cs · UIPunch.cs · Palette.cs
 Docs/
 ├── GDD/   BMU1421_23080410015_GDD.pdf   # Oyun Tasarım Dokümanı
-├── Sunum/ Dolmus_Dash_Sunum.pdf         # 17 slaytlık sunum
+├── Sunum/ BMU1421_23080410015_Sunum.pdf # 17 slaytlık sunum
+├── Rapor/ BMU1421_23080410015_Rapor.pdf # Dönem projesi raporu
 └── Ekran/                               # README görselleri
 ```
 
@@ -176,7 +180,8 @@ flowchart LR
 ## Belgeler
 
 - 📄 [Oyun Tasarım Dokümanı (GDD)](Docs/GDD/BMU1421_23080410015_GDD.pdf)
-- 📊 [Sunum (17 slayt)](Docs/Sunum/Dolmus_Dash_Sunum.pdf)
+- 📊 [Sunum (17 slayt)](Docs/Sunum/BMU1421_23080410015_Sunum.pdf)
+- 📘 [Dönem Projesi Raporu](Docs/Rapor/BMU1421_23080410015_Rapor.pdf)
 
 ## Sürüm geçmişi
 
@@ -189,9 +194,11 @@ flowchart LR
 | 0.5 | 15.12.2026 | Kalp sistemi + 1,5 sn koruma; bahşiş hedefe sayılmıyor; sabır düzeltmesi; öğretici ipuçları; güvenli alan; fren parmak takibi |
 | 1.0 | 15.12.2026 | “Bir Tam!” başlığı, sunum ekran görüntüsü aracı, test senaryosu menüsü |
 | 1.0.1 | 22.12.2026 | GDD, sunum PDF'i ve README eklendi |
+| 1.1 | 22.12.2026 | Teslim için Windows derlemesi menüsü (`Dolmuş Dash → Teslim İçin Windows Derlemesi Al`), çalıştırma kontrolü; dönem projesi raporu, düzeltilmiş sunum |
 
 ## Bilinen eksikler ve yol haritası
 
+- [x] Windows (.exe) derlemesi (0 hata, açılış 1,3 sn)
 - [ ] Android (APK) derlemesi ve gerçek telefonda dokunmatik/titreşim testi
 - [ ] Bağımsız oyuncu testi (GDD Ek A)
 - [ ] Müzik ve ses seviyesi ayarı
