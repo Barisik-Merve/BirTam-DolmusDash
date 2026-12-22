@@ -11,6 +11,7 @@
 ![URP](https://img.shields.io/badge/Render-Universal%202D%20(URP)-blue)
 ![Platform](https://img.shields.io/badge/Hedef-Android%20%C2%B7%20dikey-3DDC84?logo=android&logoColor=white)
 ![Ders](https://img.shields.io/badge/BMU1421-Dijital%20Oyun%20Tasar%C4%B1m%C4%B1-F4B92B)
+[![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-green.svg)](LICENSE)
 
 <img src="Docs/Ekran/1_ana_menu.jpg" width="200" alt="Ana menü"> <img src="Docs/Ekran/2_odeme_hesap_modu.jpg" width="200" alt="Ödeme anı ve hesap modu"> <img src="Docs/Ekran/3_gece_tatvan_bitlis.jpg" width="200" alt="Gece, Tatvan–Bitlis hattı"> <img src="Docs/Ekran/4_hat_tamamlandi.jpg" width="200" alt="Hat tamamlandı ekranı">
 
@@ -195,6 +196,7 @@ flowchart LR
 | 1.0 | 15.12.2026 | “Bir Tam!” başlığı, sunum ekran görüntüsü aracı, test senaryosu menüsü |
 | 1.0.1 | 22.12.2026 | GDD, sunum PDF'i ve README eklendi |
 | 1.1 | 22.12.2026 | Teslim için Windows derlemesi menüsü (`Dolmuş Dash → Teslim İçin Windows Derlemesi Al`), çalıştırma kontrolü; dönem projesi raporu, düzeltilmiş sunum |
+| 1.1.1 | 22.12.2026 | MIT lisansı (LICENSE) ve üçüncü taraf lisans notları eklendi |
 
 ## Bilinen eksikler ve yol haritası
 
@@ -206,7 +208,8 @@ flowchart LR
 
 ## Lisans ve teşekkür
 
-- Bu proje **BMU1421 Dijital Oyun Tasarımı** dersi için hazırlanmış bir öğrenci projesidir; tüm hakları geliştiricisine aittir.
+- Bu projenin kodu **[MIT Lisansı](LICENSE)** ile yayınlanmıştır © 2026 Merve Barışık. Kodu, telif satırını ve lisans metnini koruyarak kullanabilir, değiştirebilir ve paylaşabilirsiniz.
+- Proje, **BMU1421 Dijital Oyun Tasarımı** dersi için hazırlanmış bir öğrenci projesidir. Ders ödevi olarak başkası adına teslim edilmesi lisansla değil, üniversitenin akademik dürüstlük kurallarıyla ilgilidir; lütfen yapmayın.
 - Harici model, doku, ses veya müzik kullanılmadı. Yazı tipi Unity'nin yerleşik `LegacyRuntime.ttf` fontudur; Input System ve URP paketleri Unity Companion License kapsamındadır.
 - Kod, sunum ve belgeler **Claude (Anthropic)** yapay zekâ desteğiyle yazıldı; tasarım kararları, yönlendirme ve testler geliştiriciye aittir. Ayrıntılar GDD'nin lisans kaydındadır.
 
